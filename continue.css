@@ -1,0 +1,74 @@
+body{
+    background-color: #FBC2BA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 600px;
+    width: 100%;
+}
+
+.bou{
+    z-index: 2;
+}
+
+.bou img{
+    display: block;
+    width: 350px;
+}
+
+.msg{
+    position: relative;
+    padding: 20px 30px 60px 30px;
+    border-radius: 15px;
+    background-color: #FFC4CF;
+    width: 120%;
+    margin-top: -10px;
+    border-color: black;
+    border: 1px solid #000000;
+    box-sizing: border-box;
+    z-index: 1;
+}
+
+.msg p{
+    font-family: 'Indie Flower', cursive;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #443322;
+    margin: 0;
+    text-align: justify;
+}
+/*
+.button{
+    align-self: flex-end;
+    position: flex;
+    display: inline-block;
+    top: 100px;
+    right: 50px;
+}
+*/
+
+.button{
+    position: absolute;
+    bottom: -45px;
+    width: 100%;
+    right: -620px;
+    margin-top: 0;
+}
+
+.button-link{
+    display: inline-block;
+    padding: 8px 30px;
+    background-color: #fae8ed;
+    color: #333;
+    text-decoration: none;
+    border-radius: 20px;
+    text-align: center;
+}
